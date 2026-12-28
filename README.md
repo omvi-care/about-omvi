@@ -15,7 +15,7 @@
 | Текст | Про що | На сайті |
 |---|---|---|
 | [Для клієнтів](uk/clients.md) | Щоденник, сон, активність, практики, приватність, ціна, питання | [omvi.care/uk](https://omvi.care/uk) |
-| [Для психологів](uk/therapists.md) | Кабінет, Omvi-лінк, розклад, відеосесії, аналітика, питання | [/therapists](https://omvi.care/uk/therapists) |
+| [Для психологів](uk/therapists.md) | Кабінет, Omvi link, розклад, відеосесії, аналітика, питання | [/therapists](https://omvi.care/uk/therapists) |
 | [Тарифи](uk/pricing.md) | Порівняння Base, Pro та Max | [/pricing](https://omvi.care/uk/pricing) |
 | [Для студентів](uk/students.md) | Початок приватної практики | [/students](https://omvi.care/uk/students) |
 | [Для закладів освіти](uk/schools.md) | Програма Omvi для освіти | [/schools](https://omvi.care/uk/schools) |
