@@ -18,6 +18,8 @@
 | [Для клієнтів](uk/clients.md) | Щоденник, сон, активність, практики, приватність, ціна, питання | [omvi.care/uk](https://omvi.care/uk) |
 | [Для психологів](uk/therapists.md) | Кабінет, Omvi link, розклад, відеосесії, аналітика, питання | [/therapists](https://omvi.care/uk/therapists) |
 | [Omvi link](uk/omvi-link.md) | Сайт психолога: адреса, вигляд, перевірена освіта, запис, оплата, питання | [/omvi-link](https://omvi.care/uk/omvi-link) |
+| [Калькулятор ФОП](uk/fop-calculator.md) | Картка чи ФОП: що платить клієнт, декларація, ставки на 2027 рік | [/fop-calculator](https://omvi.care/uk/fop-calculator) |
+| [Як відкрити ФОП](uk/fop-guide.md) | КВЕДи для психолога, група, заява в Дії, рахунок | [/fop-guide](https://omvi.care/uk/fop-guide) |
 | [Тарифи](uk/pricing.md) | Порівняння Base, Pro та Max | [/pricing](https://omvi.care/uk/pricing) |
 | [Для студентів](uk/students.md) | Початок приватної практики | [/students](https://omvi.care/uk/students) |
 | [Для закладів освіти](uk/schools.md) | Програма Omvi для освіти | [/schools](https://omvi.care/uk/schools) |
@@ -56,6 +58,8 @@ Omvi — назва, під якою веде діяльність компан�
 | [For clients](en/clients.md) | Diary, sleep, activity, practices, privacy, price, questions | [omvi.care/en](https://omvi.care/en) |
 | [For therapists](en/therapists.md) | Workspace, Omvi link, schedule, video sessions, analytics, questions | [/therapists](https://omvi.care/en/therapists) |
 | [Omvi link](en/omvi-link.md) | A psychologist’s website: address, look, verified education, booking, payment, questions | [/omvi-link](https://omvi.care/en/omvi-link) |
+| [FOP calculator](en/fop-calculator.md) | Card or FOP (Ukrainian sole proprietor): what the client pays, tax returns, 2027 rates | [/fop-calculator](https://omvi.care/en/fop-calculator) |
+| [How to open a FOP](en/fop-guide.md) | Activity codes for psychologists, tax group, application in Diia, account | [/fop-guide](https://omvi.care/en/fop-guide) |
 | [Pricing](en/pricing.md) | Base, Pro, and Max compared | [/pricing](https://omvi.care/en/pricing) |
 | [For students](en/students.md) | Starting a private practice | [/students](https://omvi.care/en/students) |
 | [For educational institutions](en/schools.md) | The Omvi for Education program | [/schools](https://omvi.care/en/schools) |

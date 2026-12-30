@@ -66,6 +66,8 @@ Clients pay by card when they book, and the money is charged after the session. 
 - **To your business account.** Payments go through monobank connected to your sole proprietorship.[^fop] You pay taxes on sessions as usual, under your tax group.
 - **To your card. From January 8, 2027.** You’ll be able to receive payments to a Ukrainian bank card without a sole proprietorship. All it takes is the IBAN of your personal hryvnia account.
 
+[What works out better for you](https://omvi.care/en/fop-calculator)
+
 ## Why Omvi is the best place for your practice.
 
 - **Omvi link: From hello to payment with one link.** Clients learn about you, pick a time, and pay for the session by card.
