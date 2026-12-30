@@ -59,7 +59,7 @@ Your phone counts steps while it’s in your pocket. A watch or fitness tracker 
 
 ### Does Omvi replace therapy?
 
-Omvi works alongside therapy. Between sessions, it helps you write down what happened, notice patterns, and come to your session with your notes. Diagnosis, treatment, and crisis care come from professionals. If things are very hard right now, call 112 or the crisis line at 0 800 33 20 29. Both are free and open 24/7.[^4]
+Omvi works alongside therapy. Between sessions, it helps you write down what happened, notice patterns, and come to your session with your notes. Diagnosis, treatment, and crisis care come from professionals. If things are very hard right now, call 112 or the crisis line at 0 800 33 20 29. Both are free and open 24/7.[^4] [Learn more about urgent professional help](https://omvi.care/en/support)
 
 ### How do I connect with my therapist?
 

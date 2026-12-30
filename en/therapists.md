@@ -13,7 +13,7 @@ Every detail is in its place before you even think of it. A client finds your Om
 One link for every bio. Behind it, your whole practice. Clients book right from the page, and the session lands straight in your schedule.
 
 - **How I work.** Who you work with, what your style is, and which methods you trained in. Your strengths show at a glance.
-- **Formats.** The length and price of each service and your cancellation rules, from free cancellation to the fee for a no-show.
+- **Formats.** The length and price of each format and your cancellation rules, from free cancellation to the fee for a no-show.
 - **Questions.** Answers to what clients usually ask before a first meeting, from payment documents to what happens if the power goes out.
 - **Media.** Podcasts, interviews, columns, and talks that show the mark you leave on your field.
 - **Introductions before the click.** When you share your Omvi link on social media or in messengers, a card built from your page details appears beneath it. Clients see who you are and what you work with right in their feed or chat, before they even open the link.

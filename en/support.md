@@ -46,4 +46,4 @@ To get a copy of your data, correct it, or delete it, email support@omvi.care. W
 
 - **Support and data requests:** support@omvi.care
 
-**Company:** Mamont Inc., 254 Chapman Rd, Ste 208 #22519, Newark, Delaware 19702, USA. **Representative in Ukraine:** 4Ye Karpenka-Karoho St., Bucha, Kyiv Oblast, 08292, Ukraine.
+**Company:** Mamont Inc., 254 Chapman Rd, Ste 208 #22519, Newark, Delaware 19702, USA. **Representative in Ukraine:** 8-A Nove Shose St., premises 85, Bucha, Bucha Raion, Kyiv Oblast, 08292, Ukraine.

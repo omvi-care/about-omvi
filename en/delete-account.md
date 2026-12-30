@@ -26,3 +26,7 @@ Links with therapists are ended and your name is erased from them. We keep no ba
 ## No access to the app?
 
 Write to us from the email you signed up with, and we will delete the account within 48 hours.
+
+## Need help instead?
+
+If something is not working, write to us first — we are glad to help.

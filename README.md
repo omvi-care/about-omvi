@@ -8,6 +8,7 @@
 
 - **Для клієнтів.** Щоденник думок, настрій, сон, активність та практики в одному застосунку для iPhone і Android. Клієнт сам вирішує, що відкрити своєму психологу. Підписка коштує $7.99 на місяць або $59.99 на рік.
 - **Для психологів.** Сторінка із записом, розклад, відеосесії, оплата, нотатки, аналітика та дані, якими клієнт ділиться між сесіями. Тариф Base безкоштовний завжди, Pro коштує $9 на місяць, Max — $29. Комісія Omvi із сесій — 0%.
+- **Omvi link.** Безкоштовний сайт психолога за адресою omvi.care/імʼя. Клієнт знайомиться з психологом, бачить перевірену освіту, обирає час та оплачує сесію.
 - **Для закладів освіти.** Партнерська програма для закладів, які навчають психологів: кабінет для студентів та випускників.
 
 ### Сторінки
@@ -16,6 +17,7 @@
 |---|---|---|
 | [Для клієнтів](uk/clients.md) | Щоденник, сон, активність, практики, приватність, ціна, питання | [omvi.care/uk](https://omvi.care/uk) |
 | [Для психологів](uk/therapists.md) | Кабінет, Omvi link, розклад, відеосесії, аналітика, питання | [/therapists](https://omvi.care/uk/therapists) |
+| [Omvi link](uk/omvi-link.md) | Сайт психолога: адреса, вигляд, перевірена освіта, запис, оплата, питання | [/omvi-link](https://omvi.care/uk/omvi-link) |
 | [Тарифи](uk/pricing.md) | Порівняння Base, Pro та Max | [/pricing](https://omvi.care/uk/pricing) |
 | [Для студентів](uk/students.md) | Початок приватної практики | [/students](https://omvi.care/uk/students) |
 | [Для закладів освіти](uk/schools.md) | Програма Omvi для освіти | [/schools](https://omvi.care/uk/schools) |
@@ -44,6 +46,7 @@ Omvi — назва, під якою веде діяльність компан�
 
 - **For clients.** A thought diary, mood, sleep, activity, and practices in one app for iPhone and Android. Clients choose what to share with their therapist. The subscription is $7.99 per month or $59.99 per year.
 - **For therapists.** A booking page, schedule, video sessions, payments, notes, analytics, and the data clients choose to share between sessions. The Base plan is always free, Pro is $9 a month, and Max is $29. Omvi’s fee on sessions is 0%.
+- **Omvi link.** A free website for psychologists at omvi.care/name. Clients get to know the psychologist, see their verified education, pick a time, and pay for the session.
 - **For educational institutions.** A partner program for institutions that train psychologists, with a workspace for their students and graduates.
 
 ### Pages
@@ -52,6 +55,7 @@ Omvi — назва, під якою веде діяльність компан�
 |---|---|---|
 | [For clients](en/clients.md) | Diary, sleep, activity, practices, privacy, price, questions | [omvi.care/en](https://omvi.care/en) |
 | [For therapists](en/therapists.md) | Workspace, Omvi link, schedule, video sessions, analytics, questions | [/therapists](https://omvi.care/en/therapists) |
+| [Omvi link](en/omvi-link.md) | A psychologist’s website: address, look, verified education, booking, payment, questions | [/omvi-link](https://omvi.care/en/omvi-link) |
 | [Pricing](en/pricing.md) | Base, Pro, and Max compared | [/pricing](https://omvi.care/en/pricing) |
 | [For students](en/students.md) | Starting a private practice | [/students](https://omvi.care/en/students) |
 | [For educational institutions](en/schools.md) | The Omvi for Education program | [/schools](https://omvi.care/en/schools) |

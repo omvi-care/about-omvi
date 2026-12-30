@@ -8,11 +8,11 @@ Page on the site: <https://omvi.care/en/partners>
 
 Between sessions, clients often lack a tool to notice what’s happening to them. And people who read you are often looking for a place to start caring for their well-being. Now you can offer them Omvi: for $7.99 a month, it helps track mood, sleep, and events and see how they connect. If you recommend Omvi and the person subscribes, you get half of every payment.[^1]
 
-## Link: One address for everything.
+## One address for everything.
 
-Your omvi.care/your-name page sits in the profile of every social network you use and works as your partner link. Through it, people book sessions with you or download the app to try it at their own pace first. Everyone who signs up through your page is linked to your partner account,[^2] and fellow therapists are too. As soon as any of them subscribes in Omvi, half of the payment[^1] comes to you.
+Your Omvi link sits in the profile of every social network you use and works as your partner link. Through it, people book sessions with you or download the app to try it at their own pace first. Everyone who signs up through your page is linked to your partner account,[^2] and fellow therapists are too. As soon as any of them subscribes in Omvi, half of the payment[^1] comes to you.
 
-- **Gift.** People who come through your link get their first month of Omvi with everything open. The email comes in your name and notes that you’re an Omvi partner. They know in advance when the free month ends and how much the subscription will cost.
+- **Gift.** People who come through your link get their first month of Omvi with everything open. Your gift shows up right in the app. They know in advance when the free month ends and how much the subscription will cost.
 - **Credit.** Some people start with the app, and that’s fine. Omvi doesn’t replace therapy, so it’s worth saying so when you recommend it. If they subscribe later, even half a year on, they stay linked to your account, and your share[^1] comes from every payment they make.
 - **Bookings.** People who come to your sessions count for you too when they book through your page. The credit applies from the first step, even if they subscribe to Omvi later. The invitation shows them that you get a share of their subscription, so your recommendation is always open.
 
