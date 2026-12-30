@@ -51,6 +51,14 @@ Psychological consultations need code 86.90. If your FOP has other codes, add it
 
 A free online website builder for psychologists and psychotherapists.
 
+## Move your practice to Omvi.
+
+Schedule, video sessions, notes, and payments in one workspace.
+
+- Set your working hours and cancellation rules
+- Send your clients your Omvi link
+- Hold sessions and keep notes in the workspace
+
 ## Notes
 
 1. This guide is for psychologists and psychotherapists who provide non-medical help. Medical practice requires a licence.
