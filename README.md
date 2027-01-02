@@ -20,6 +20,7 @@
 | [Omvi link](uk/omvi-link.md) | Сайт психолога: адреса, вигляд, перевірена освіта, запис, оплата, питання | [/omvi-link](https://omvi.care/uk/omvi-link) |
 | [Калькулятор ФОП](uk/fop-calculator.md) | Картка чи ФОП: що платить клієнт, декларація, ставки на 2027 рік | [/fop-calculator](https://omvi.care/uk/fop-calculator) |
 | [Як відкрити ФОП](uk/fop-guide.md) | КВЕДи для психолога, група, заява в Дії, рахунок | [/fop-guide](https://omvi.care/uk/fop-guide) |
+| [КВЕД 86.93](uk/kved.md) | Коли реєстр прийме новий код психолога та як його додати в Дії | [/kved](https://omvi.care/uk/kved) |
 | [Тарифи](uk/pricing.md) | Порівняння Base, Pro та Max | [/pricing](https://omvi.care/uk/pricing) |
 | [Для студентів](uk/students.md) | Початок приватної практики | [/students](https://omvi.care/uk/students) |
 | [Для закладів освіти](uk/schools.md) | Програма Omvi для освіти | [/schools](https://omvi.care/uk/schools) |
@@ -60,6 +61,7 @@ Omvi — назва, під якою веде діяльність компан�
 | [Omvi link](en/omvi-link.md) | A psychologist’s website: address, look, verified education, booking, payment, questions | [/omvi-link](https://omvi.care/en/omvi-link) |
 | [FOP calculator](en/fop-calculator.md) | Card or FOP (Ukrainian sole proprietor): what the client pays, tax returns, 2027 rates | [/fop-calculator](https://omvi.care/en/fop-calculator) |
 | [How to open a FOP](en/fop-guide.md) | Activity codes for psychologists, tax group, application in Diia, account | [/fop-guide](https://omvi.care/en/fop-guide) |
+| [KVED 86.93](en/kved.md) | When the register will accept the new code for psychologists and how to add it in Diia | [/kved](https://omvi.care/en/kved) |
 | [Pricing](en/pricing.md) | Base, Pro, and Max compared | [/pricing](https://omvi.care/en/pricing) |
 | [For students](en/students.md) | Starting a private practice | [/students](https://omvi.care/en/students) |
 | [For educational institutions](en/schools.md) | The Omvi for Education program | [/schools](https://omvi.care/en/schools) |

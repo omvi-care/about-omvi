@@ -15,7 +15,7 @@ A KVED is the code of your activity. One is the main code, the rest are addition
 - **86.90, main: Consultations and psychotherapy.** Other human health activities
 - **85.59, additional: Courses, lectures, workshops.** Other education n.e.c.
 
-From January 1, 2027, the new classification has code 86.93, made for psychologists and psychotherapists. Both classifications are valid throughout 2027, so 86.90 works now too. If Diia already shows the new codes, yours is 86.93. Changing a code in Diia is free.
+From January 1, 2027, the new classification has code 86.93, made for psychologists and psychotherapists. Both classifications are valid throughout 2027, so 86.90 works now too. The register is expected to start accepting the new code in the first half of 2027.
 
 ## Choose your tax group.
 
